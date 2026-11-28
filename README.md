@@ -104,4 +104,4 @@ npm run check    # validates every entry, type-checks and runs the tests
 
 WhyMDM is not affiliated with or endorsed by Apple Inc. Apple, iPhone, iPad and Mac are trademarks of Apple Inc.
 
-Maintained by Pradeep Dahiya. I'm founder and software architect at ScotiTech, which makes an MDM product. WhyMDM is independent and vendor-neutral, and it will stay that way.
+Maintained by Pradeep Dahiya. I'm founder, CEO and software architect at ScotiTech, which makes an MDM product. WhyMDM is independent and vendor-neutral, and it will stay that way.
